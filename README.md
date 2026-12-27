@@ -1,14 +1,23 @@
-# Maxi (`goetzmaxi97-svg`)
+# Hallo, ich bin Maximilian (`goetzmaxi97-svg`)
 
-Entwickler für **Embedded-C, MIPS-Homebrew & On-Device-Edge-KI** auf klassischer 32-MB-Hardware.
+### Embedded Systems, Retro-Hardware & Edge-AI
 
-### Aktuelles Hauptprojekt
-- **[PSP-1000 32MB Ultimate Suite (2026 Edition)](https://github.com)** – Komplettes 2026er Ökosystem für die Sony PSP-1000 / 1001 (32 MB RAM):
-  - **ARK-5 Lite32 CFW:** Selbst kompilierter Kernel (`WPA2-CCMP`, `256-KB`-ISO-Cache-Guard, `333/166 MHz` PS1-POPS-Boost)
-  - **System-Copilot Overlay (`[L + R + NOTE]`):** XMB- & In-Game-Wächter mit Zwei-Wege-KI-Handoff
-  - **Deutscher Offline-KI-Assistent:** 90M-Hybridmodell mit VFPU-Beschleunigung, `wissen.bin` & Edge-TTS
-  - **Tilefinch 2026 Browser, PSPFlipper & Suite-Manager 2026**
-  - Direkt-Download: **[Release v1.6](https://github.com)**
+Ich entwickle speicheroptimierte Systemsoftware, Custom-Firmwares und lokale KI-Anwendungen für klassische Konsolen-Hardware wie die **Sony PSP-1000** (32 MB RAM).
 
-### Schwerpunkte
-`C (MIPS / Allegrex)` · `PSP Kernel & PRX-Plugins` · `Low-Memory Edge-AI (32 MB RAM)` · `TLS 1.3 & Embedded Networking`
+## Schwerpunkt-Projekt
+
+### [PSP-1000 32MB Ultimate Suite](https://github.com)
+
+Ein geschlossenes 2026er Software-Ökosystem in C und MIPS-Assembly mit 10 abgestimmten Modulen:
+
+* **Kernel & Speicher:** Angepasstes ARK-5 mit direkt im Flash verankerten Plugins sowie optionalem exFAT-Treiber bis 2 TB.
+* **Lokale KI & Overlay:** VFPU-beschleunigtes 90M-Sprachmodell mit deutscher Sprachausgabe und systemweitem Schnellzugriff.
+* **Audio & Grafik:** 64-Bit-DSP-Musikplayer mit 3D-Raumklang sowie Hardware-Gamma-Kalibrierung für das Sharp-TFT-Display.
+* **Netzwerk & Dateien:** Material-Dateimanager mit integriertem WiFi-FTP-Server, DLNA-Scanner und SMB-Unterstützung.
+
+## Technologien
+
+![C](https://shields.io)
+![Embedded](https://shields.io)
+![Audio](https://shields.io)
+![AI](https://shields.io)
