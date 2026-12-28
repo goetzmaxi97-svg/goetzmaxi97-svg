@@ -1,4 +1,3 @@
-# Hallo, ich bin Maximilian (`goetzmaxi97-svg`)
 
 ### Embedded Systems, Retro-Hardware & Edge-AI
 
